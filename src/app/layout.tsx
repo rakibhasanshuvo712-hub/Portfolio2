@@ -11,7 +11,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 export const metadata: Metadata = {
   title: "Rakib Hasan Shuvo — Full-Stack Developer in Progress",
   description:
-    "Portfolio of Rakib Hasan Shuvo — CSE student from Bangladesh building Bazar Dor, Fit Log and modern web apps with React, Next.js, TypeScript.",
+    "Portfolio of Rakib Hasan Shuvo — CSE student from Bangladesh building WedPlan, BookNook, banglacli and modern web apps with React, Next.js, TypeScript.",
   openGraph: {
     title: "Rakib Hasan Shuvo — Portfolio",
     description: "CSE Student & Aspiring Full-Stack Developer.",

@@ -34,7 +34,18 @@ export default function Projects() {
                   <span className="font-black text-white/20">{String(i + 1).padStart(2, "0")}</span>
                 </div>
                 <h3 className="mt-2 text-lg font-extrabold text-white group-hover:text-amber-200">{p.title}</h3>
-                {p.pinned && <span className="mt-2 w-fit rounded-full border border-amber-300/30 bg-amber-300/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-amber-200">Pinned on GitHub</span>}
+                {p.pinned && (
+                  <span className="mt-2 flex w-fit flex-wrap items-center gap-2">
+                    <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-amber-200">
+                      Pinned on GitHub
+                    </span>
+                    {p.updated && (
+                      <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+                        Updated {p.updated}
+                      </span>
+                    )}
+                  </span>
+                )}
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-400">{p.description}</p>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {p.tags.map((t) => (

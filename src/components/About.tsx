@@ -24,7 +24,7 @@ export default function About() {
           <SectionHeading
             kicker="About me"
             title="Code, curiosity & clean interfaces."
-            desc="I’m Rakib Hasan Shuvo, a CSE student from Bangladesh turning ideas into live web apps. I obsess over responsive layouts, smooth interactions, and learning full-stack by shipping — Bazar Dor, Fit Log and more."
+            desc="I’m Rakib Hasan Shuvo, a CSE student from Bangladesh turning ideas into live web apps. I obsess over responsive layouts, smooth interactions, and learning full-stack by shipping — WedPlan, BookNook, banglacli and more."
           />
           <Reveal delay={0.05}>
             <blockquote className="glass relative overflow-hidden rounded-2xl p-5 text-sm leading-relaxed text-slate-300">
@@ -70,14 +70,14 @@ export default function About() {
                   {"  "}base: <span className="text-amber-200">&quot;Savar, Dhaka 🇧🇩&quot;</span>,{"\n"}
                   {"  "}focus: [<span className="text-emerald-300">&quot;React&quot;</span>, <span className="text-emerald-300">&quot;Next.js&quot;</span>, <span className="text-emerald-300">&quot;TypeScript&quot;</span>],{"\n"}
                   {"  "}backend: <span className="text-amber-200">&quot;Node + Express + MongoDB ⏳&quot;</span>,{"\n"}
-                  {"  "}shipped: <span className="text-cyan-300">["Bazar Dor", "Fit Log"]</span>,{"\n"}
+                  {"  "}shipped: <span className="text-cyan-300">[&quot;WedPlan&quot;, &quot;BookNook&quot;, &quot;Bazar Dor&quot;]</span>,{"\n"}
                   {"  "}motto: <span className="text-amber-200">&quot;learn by shipping 🚀&quot;</span>,{"\n"}
                   {"  "}hireable: <span className="text-fuchsia-400">true</span>{"\n"}
                   <span className="text-slate-300">{"}"}</span>;
                 </code>
               </pre>
               <div className="flex items-center justify-between border-t border-white/10 bg-white/[0.02] px-6 py-3 text-[11px]">
-                <span className="font-mono text-slate-500">▸ 6 projects • 20 repos • 2 live</span>
+                <span className="font-mono text-slate-500">▸ 8 projects • 20 repos • 6 live</span>
                 <span className="bg-gradient-to-r from-amber-200 to-fuchsia-300 bg-clip-text font-bold text-transparent">TypeScript ✓ No errors</span>
               </div>
             </div>

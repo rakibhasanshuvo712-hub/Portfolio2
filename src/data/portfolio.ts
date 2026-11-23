@@ -17,6 +17,7 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
+  { label: "Live Sites", href: "#sites" },
   { label: "Journey", href: "#journey" },
   { label: "Contact", href: "#contact" },
 ];
@@ -67,12 +68,81 @@ export type Project = {
   source: string;
   featured?: boolean;
   pinned?: boolean;
+  updated?: string;
 };
 
 const projectList: Project[] = [
   {
-    id: "bazar-dor",
+    id: "wanderlast-frontend",
     index: "01",
+    title: "Wanderlast",
+    category: "Next.js · TypeScript",
+    description:
+      "A travel-inspired web experience with a shadcn-based component system, carousels, date pickers, charts and Better Auth + MongoDB — my newest pinned build.",
+    tags: ["Next.js 16", "TypeScript", "Tailwind", "MongoDB", "Better Auth"],
+    source: "https://github.com/rakibhasanshuvo712-hub/wanderlast-frontend",
+    pinned: true,
+    featured: true,
+    updated: "Oct 2026",
+  },
+  {
+    id: "borrowbook-client",
+    index: "02",
+    title: "BookNook — BorrowBook",
+    category: "Next.js · TypeScript",
+    description:
+      "A community library app: discover books, share your own titles and track borrows. Email auth, profile editing, return dates, toasts and a Swiper home banner, backed by an Express + MongoDB API.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "Better Auth", "Swiper"],
+    live: "https://borrowbook-client.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/borrowbook-client",
+    pinned: true,
+    featured: true,
+    updated: "Nov 2026",
+  },
+  {
+    id: "wedplan-client",
+    index: "03",
+    title: "WedPlan — Client",
+    category: "Next.js · TypeScript",
+    description:
+      "Role-based wedding planning marketplace with search and filters, vendor studio, customer dashboard, admin governance, Google sign-in and Stripe premium upgrades.",
+    tags: ["Next.js 16", "TypeScript", "Tailwind", "Stripe", "JWT"],
+    live: "https://wedplan-frontend-two.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/wedplan-client",
+    pinned: true,
+    featured: true,
+    updated: "Nov 2026",
+  },
+  {
+    id: "wedplan-server",
+    index: "04",
+    title: "WedPlan — Server API",
+    category: "Express · MongoDB",
+    description:
+      "The REST API behind WedPlan: JWT auth with server-side RBAC, service moderation, booking conflict prevention, Stripe webhooks and a read-only financial ledger — covered by 16 integration tests.",
+    tags: ["Express.js", "MongoDB", "Mongoose", "Stripe", "Jest"],
+    live: "https://wedplan-backend-inky.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/wedplan-server",
+    pinned: true,
+    updated: "Nov 2026",
+  },
+  {
+    id: "banglacli",
+    index: "05",
+    title: "banglacli",
+    category: "CLI · TypeScript",
+    description:
+      "An open-source BYOK terminal coding agent fluent in Bangla, Banglish and English, with OpenCode-style Build & Plan modes, four workspace tools and free Gemini / OpenRouter model support.",
+    tags: ["TypeScript", "CLI", "AI Agent", "BYOK", "npm"],
+    live: "https://www.npmjs.com/package/banglacli",
+    source: "https://github.com/rakibhasanshuvo712-hub/banglacli",
+    pinned: true,
+    featured: true,
+    updated: "Nov 2026",
+  },
+  {
+    id: "bazar-dor",
+    index: "06",
     title: "Bazar Dor (বাজার দর)",
     category: "Next.js · TypeScript",
     description:
@@ -84,7 +154,7 @@ const projectList: Project[] = [
   },
   {
     id: "fit-log",
-    index: "02",
+    index: "07",
     title: "Fit Log",
     category: "Next.js · TypeScript",
     description:
@@ -92,59 +162,77 @@ const projectList: Project[] = [
     tags: ["Next.js", "React", "TypeScript", "Tailwind", "Vercel"],
     live: "https://fit-log-sandy.vercel.app/",
     source: "https://github.com/rakibhasanshuvo712-hub/fit-log",
-    pinned: true,
-    featured: true,
   },
   {
     id: "stack-builder",
-    index: "03",
+    index: "08",
     title: "Technology Stack Builder",
     category: "React · TypeScript",
     description:
       "Interactive React app for exploring technologies and building a personal stack with add, remove and manage actions.",
     tags: ["React", "TypeScript", "Tailwind", "Toastify"],
     source: "https://github.com/rakibhasanshuvo712-hub/Assignment-5",
-    pinned: true,
-  },
-  {
-    id: "borrowhub",
-    index: "04",
-    title: "BorrowHub",
-    category: "Web App · UI",
-    description:
-      "Book / item borrowing web interface with listings, categories and clean responsive layout. Built to practice real-world CRUD-style UI flows.",
-    tags: ["HTML", "CSS", "JavaScript", "Responsive"],
-    source: "https://github.com/rakibhasanshuvo712-hub/BorrowHub",
-  },
-  {
-    id: "nextjs-book",
-    index: "05",
-    title: "Nextjs Book App",
-    category: "Next.js · Learning",
-    description:
-      "Next.js book exploration project — routing, data fetching and component structure practice on the way to full-stack.",
-    tags: ["Next.js", "TypeScript", "Learning"],
-    source: "https://github.com/rakibhasanshuvo712-hub/nextjs-Book",
-  },
-  {
-    id: "ph-a1",
-    index: "06",
-    title: "PH-A1 Landing Page",
-    category: "HTML · CSS",
-    description:
-      "Responsive landing page focused on clean, user-friendly interface using only HTML and CSS.",
-    tags: ["HTML", "CSS", "Responsive UI"],
-    source: "https://github.com/rakibhasanshuvo712-hub/ph-a1",
-    pinned: true,
   },
 ];
 
-const pinnedRepositoryOrder = ["stack-builder", "ph-a1", "fit-log"];
+// Keep projects in the same order as the pinned repositories on GitHub.
+const pinnedRepositoryOrder = [
+  "wanderlast-frontend",
+  "borrowbook-client",
+  "wedplan-client",
+  "wedplan-server",
+  "banglacli",
+];
 export const projects: Project[] = [...projectList].sort((a, b) => {
   const aOrder = a.pinned ? pinnedRepositoryOrder.indexOf(a.id) : pinnedRepositoryOrder.length;
   const bOrder = b.pinned ? pinnedRepositoryOrder.indexOf(b.id) : pinnedRepositoryOrder.length;
   return aOrder - bOrder;
 });
+
+export type LiveSite = {
+  id: string;
+  name: string;
+  domain: string;
+  url: string;
+  blurb: string;
+  accent: string;
+};
+
+// Sites that can be opened in the browser interface below.
+export const liveSites: LiveSite[] = [
+  {
+    id: "wedplan",
+    name: "WedPlan",
+    domain: "wedplan-frontend-two.vercel.app",
+    url: "https://wedplan-frontend-two.vercel.app",
+    blurb: "Wedding services marketplace with customer, vendor and admin dashboards.",
+    accent: "from-fuchsia-500/70 via-violet-600/40 to-transparent",
+  },
+  {
+    id: "booknook",
+    name: "BookNook",
+    domain: "borrowbook-client.vercel.app",
+    url: "https://borrowbook-client.vercel.app",
+    blurb: "Community library to browse, share and borrow books.",
+    accent: "from-cyan-500/70 via-blue-600/40 to-transparent",
+  },
+  {
+    id: "bazar-dor",
+    name: "Bazar Dor",
+    domain: "bazar-dor-three.vercel.app",
+    url: "https://bazar-dor-three.vercel.app/",
+    blurb: "Daily market prices in Bangladesh, in Bengali.",
+    accent: "from-emerald-500/70 via-teal-600/40 to-transparent",
+  },
+  {
+    id: "fit-log",
+    name: "Fit Log",
+    domain: "fit-log-sandy.vercel.app",
+    url: "https://fit-log-sandy.vercel.app/",
+    blurb: "Workout plans and progress tracking.",
+    accent: "from-amber-500/70 via-pink-600/40 to-transparent",
+  },
+];
 
 export const journey = [
   {
@@ -153,9 +241,9 @@ export const journey = [
     desc: "Studying Computer Science & Engineering while building projects with HTML, CSS, JS, React, Next.js and MongoDB.",
   },
   {
-    period: "2025",
-    title: "Frontend Projects — React & Next.js",
-    desc: "Built Bazar Dor, Fit Log and Stack Builder. Learned TypeScript, Tailwind, auth, protected routes and Vercel deployment.",
+    period: "2026",
+    title: "Full-Stack Projects — Auth, Payments & AI Tools",
+    desc: "Built WedPlan (Stripe, RBAC, admin tooling), BookNook (Better Auth), banglacli, and shipped several apps to Vercel.",
   },
   {
     period: "Next",

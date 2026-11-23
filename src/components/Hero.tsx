@@ -121,7 +121,7 @@ export default function Hero() {
 
           <div className="mt-8 grid max-w-md grid-cols-3 gap-3">
             {[
-              { n: "6+", l: "Projects" },
+              { n: "8", l: "Projects" },
               { n: "8", l: "Tech Groups" },
               { n: "20", l: "Repos" },
             ].map((s) => (
@@ -156,7 +156,7 @@ export default function Hero() {
 
           <div className="glass animate-floaty absolute -left-8 top-10 flex items-center gap-2 rounded-2xl px-4 py-2.5 text-xs font-bold text-white" style={{ animationDelay: "-2s" }}>
             <span className="rounded-lg bg-gradient-to-r from-emerald-400 to-cyan-400 p-1.5 text-slate-950"><Trophy size={14} /></span>
-            Bazar Dor • Live
+            WedPlan • Live
           </div>
           <div className="glass animate-floaty absolute -right-6 top-1/2 flex items-center gap-2 rounded-2xl px-4 py-2.5 text-xs font-bold text-white" style={{ animationDelay: "-3.5s" }}>
             <span className="rounded-lg bg-gradient-to-r from-fuchsia-500 to-violet-500 p-1.5 text-white"><Zap size={14} /></span>
