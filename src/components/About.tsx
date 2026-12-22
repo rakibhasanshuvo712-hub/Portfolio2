@@ -1,6 +1,9 @@
 import { Code2, Server, LayoutDashboard, Rocket, Heart, Target, Coffee } from "lucide-react";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
+import { githubStats, projects } from "@/data/portfolio";
+
+const liveCount = projects.filter((p) => p.live).length;
 
 const cards = [
   { icon: LayoutDashboard, n: "01", title: "Frontend Development", desc: "Pixel-clean responsive interfaces with React, Next.js and Tailwind.", grad: "from-fuchsia-500 to-violet-600", glow: "hover:shadow-[0_12px_50px_rgba(217,70,239,0.4)]" },
@@ -24,7 +27,7 @@ export default function About() {
           <SectionHeading
             kicker="About me"
             title="Code, curiosity & clean interfaces."
-            desc="I’m Rakib Hasan Shuvo, a CSE student from Bangladesh turning ideas into live web apps. I obsess over responsive layouts, smooth interactions, and learning full-stack by shipping — WedPlan, BookNook, banglacli and more."
+            desc="I’m Rakib Hasan Shuvo, a CSE student from Bangladesh turning ideas into live web, AI and mobile apps. I obsess over responsive layouts, smooth interactions, and learning full-stack by shipping — CareSync, Sahayata, WedPlan, BookNook, banglacli and more."
           />
           <Reveal delay={0.05}>
             <blockquote className="glass relative overflow-hidden rounded-2xl p-5 text-sm leading-relaxed text-slate-300">
@@ -69,15 +72,15 @@ export default function About() {
                   {"  "}name: <span className="text-amber-200">&quot;Rakib Hasan Shuvo&quot;</span>,{"\n"}
                   {"  "}base: <span className="text-amber-200">&quot;Savar, Dhaka 🇧🇩&quot;</span>,{"\n"}
                   {"  "}focus: [<span className="text-emerald-300">&quot;React&quot;</span>, <span className="text-emerald-300">&quot;Next.js&quot;</span>, <span className="text-emerald-300">&quot;TypeScript&quot;</span>],{"\n"}
-                  {"  "}backend: <span className="text-amber-200">&quot;Node + Express + MongoDB ⏳&quot;</span>,{"\n"}
-                  {"  "}shipped: <span className="text-cyan-300">[&quot;WedPlan&quot;, &quot;BookNook&quot;, &quot;Bazar Dor&quot;]</span>,{"\n"}
+                  {"  "}backend: <span className="text-amber-200">&quot;Express + Fastify + MongoDB ⚡&quot;</span>,{"\n"}
+                  {"  "}shipped: <span className="text-cyan-300">[&quot;CareSync&quot;, &quot;Sahayata&quot;, &quot;WedPlan&quot;, &quot;banglacli&quot;]</span>,{"\n"}
                   {"  "}motto: <span className="text-amber-200">&quot;learn by shipping 🚀&quot;</span>,{"\n"}
                   {"  "}hireable: <span className="text-fuchsia-400">true</span>{"\n"}
                   <span className="text-slate-300">{"}"}</span>;
                 </code>
               </pre>
               <div className="flex items-center justify-between border-t border-white/10 bg-white/[0.02] px-6 py-3 text-[11px]">
-                <span className="font-mono text-slate-500">▸ 8 projects • 20 repos • 6 live</span>
+                <span className="font-mono text-slate-500">▸ {projects.length} projects • {githubStats.publicRepos} repos • {liveCount} live</span>
                 <span className="bg-gradient-to-r from-amber-200 to-fuchsia-300 bg-clip-text font-bold text-transparent">TypeScript ✓ No errors</span>
               </div>
             </div>

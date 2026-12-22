@@ -22,6 +22,13 @@ export const navLinks = [
   { label: "Contact", href: "#contact" },
 ];
 
+export const githubStats = {
+  publicRepos: 51,
+  vercelDeployments: 28,
+  banglacliVersion: "4.3.1",
+  banglacliStars: 4,
+};
+
 export const skillGroups = [
   {
     title: "Foundation",
@@ -29,31 +36,31 @@ export const skillGroups = [
   },
   {
     title: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
+    items: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "TanStack Query"],
   },
   {
     title: "Backend",
-    items: ["Node.js", "Express.js", "REST API", "API Integration"],
+    items: ["Node.js", "Express.js", "Fastify", "REST API", "Zod"],
   },
   {
     title: "Database",
-    items: ["MongoDB", "Mongoose", "Database Design"],
+    items: ["MongoDB", "Mongoose", "SQLite", "Database Design"],
   },
   {
-    title: "UI & Design",
-    items: ["Responsive Design", "Component UI", "Figma Basics"],
+    title: "Auth & Payments",
+    items: ["Better Auth", "JWT & RBAC", "Google OAuth", "Stripe", "SSLCommerz"],
   },
   {
-    title: "Authentication",
-    items: ["Auth", "Authorization", "Protected Routes"],
+    title: "AI & Mobile",
+    items: ["Gemini API", "AI Agents", "BYOK CLI", "Kotlin", "Jetpack Compose"],
   },
   {
     title: "Tools",
-    items: ["Git", "GitHub", "Vite", "VS Code", "Vercel"],
+    items: ["Git", "GitHub", "npm", "Vite", "VS Code", "Vercel"],
   },
   {
-    title: "Other",
-    items: ["JSON", "Debugging", "Deployment"],
+    title: "UI & Other",
+    items: ["Responsive Design", "Framer Motion", "Recharts", "PDF Export", "Deployment"],
   },
 ];
 
@@ -75,11 +82,12 @@ const projectList: Project[] = [
   {
     id: "wanderlast-frontend",
     index: "01",
-    title: "Wanderlast",
+    title: "Wanderlust",
     category: "Next.js · TypeScript",
     description:
-      "A travel-inspired web experience with a shadcn-based component system, carousels, date pickers, charts and Better Auth + MongoDB — my newest pinned build.",
+      "A curated travel web experience with a shadcn-based component system, carousels, date pickers, charts and Better Auth + MongoDB — now live on Vercel.",
     tags: ["Next.js 16", "TypeScript", "Tailwind", "MongoDB", "Better Auth"],
+    live: "https://wanderlust-frontend-psi.vercel.app",
     source: "https://github.com/rakibhasanshuvo712-hub/wanderlast-frontend",
     pinned: true,
     featured: true,
@@ -132,8 +140,8 @@ const projectList: Project[] = [
     title: "banglacli",
     category: "CLI · TypeScript",
     description:
-      "An open-source BYOK terminal coding agent fluent in Bangla, Banglish and English, with OpenCode-style Build & Plan modes, four workspace tools and free Gemini / OpenRouter model support.",
-    tags: ["TypeScript", "CLI", "AI Agent", "BYOK", "npm"],
+      "Open-source BYOK terminal coding agent (v4.3.1, 4★ on GitHub) fluent in Bangla, Banglish and English with Build & Plan modes, grep search, image pasting and free Gemini / OpenRouter model support.",
+    tags: ["TypeScript", "CLI", "AI Agent", "npm v4.3.1", "4★"],
     live: "https://www.npmjs.com/package/banglacli",
     source: "https://github.com/rakibhasanshuvo712-hub/banglacli",
     pinned: true,
@@ -141,8 +149,106 @@ const projectList: Project[] = [
     updated: "Nov 2026",
   },
   {
-    id: "bazar-dor",
+    id: "caresync-frontend",
     index: "06",
+    title: "CareSync — Telehealth",
+    category: "Next.js · TypeScript",
+    description:
+      "Full-stack role-based healthcare & specialist booking platform with AI-guided health triage, collision-free slots, SSLCommerz payment verification and downloadable PDF consultation invoices.",
+    tags: ["Next.js", "TypeScript", "Recharts", "Framer Motion", "jsPDF"],
+    live: "https://caresync-frontend-rho.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/caresync-frontend",
+    featured: true,
+    updated: "Dec 2026",
+  },
+  {
+    id: "caresync-backend",
+    index: "07",
+    title: "CareSync — Server API",
+    category: "Express · TypeScript",
+    description:
+      "Modular REST API powering CareSync: JWT + RBAC auth, Google OAuth, Gemini AI triage integration, MongoDB models, Helmet/rate-limiting middleware and server-side PDFKit invoice generation.",
+    tags: ["Express.js", "TypeScript", "MongoDB", "Gemini AI", "PDFKit"],
+    live: "https://caresync-backend-peach.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/caresync-backend",
+    updated: "Dec 2026",
+  },
+  {
+    id: "banglacli-website",
+    index: "08",
+    title: "BanglaCLI Website",
+    category: "Next.js · TypeScript",
+    description:
+      "Official landing page and interactive docs for BanglaCLI v4.3.1, featuring a live in-browser terminal simulator for Bangla, Banglish, English and PLAN-mode audit prompts.",
+    tags: ["Next.js", "TypeScript", "Lucide", "Interactive Docs", "Vercel"],
+    live: "https://banglacli-website.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/banglacli-website",
+    featured: true,
+    updated: "Dec 2026",
+  },
+  {
+    id: "community-support-frontend",
+    index: "09",
+    title: "Sahayata — Support",
+    category: "Next.js · TypeScript",
+    description:
+      "Bilingual (English & Bengali) direct donation and community support platform with offer/request feeds, two-party pledge confirmation, messaging and a moderation dashboard.",
+    tags: ["Next.js", "TypeScript", "TanStack Query", "Zod", "Fastify API"],
+    live: "https://frontend-smoky-five-57.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/community-support-frontend",
+    featured: true,
+    updated: "Nov 2026",
+  },
+  {
+    id: "vpn-apk",
+    index: "10",
+    title: "Aegis VPN",
+    category: "Android · Kotlin",
+    description:
+      "Android VPN client built with Kotlin, Jetpack Compose (Material 3) and WireGuard. Includes 1-tap encrypted DNS-over-HTTPS mode with live query logs and Curve25519 key generation.",
+    tags: ["Kotlin", "Jetpack Compose", "WireGuard", "VpnService", "APK"],
+    source: "https://github.com/rakibhasanshuvo712-hub/vpn-apk",
+    updated: "Dec 2026",
+  },
+  {
+    id: "careercraft-ai",
+    index: "11",
+    title: "CareerCraft AI",
+    category: "Next.js · TypeScript",
+    description:
+      "AI-powered ATS CV builder and job circular matchmaker tailored for the Bangladeshi and global tech job market, powered by Google Gemini.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "Gemini AI", "Vercel"],
+    live: "https://careercraft-ai-nu.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/careercraft-ai",
+    updated: "Nov 2026",
+  },
+  {
+    id: "scholarforge-ai",
+    index: "12",
+    title: "ScholarForge AI",
+    category: "Next.js · TypeScript",
+    description:
+      "Academic productivity studio for generating presentation slides, lab reports and assignments with university cover pages, Mermaid diagrams and multi-format (.pptx, .docx, .pdf) export.",
+    tags: ["Next.js", "TypeScript", "Mermaid", "AI", "Vercel"],
+    live: "https://scholar-forge-ai-alpha.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/scholarforge-ai",
+    updated: "Nov 2026",
+  },
+  {
+    id: "crop-connect",
+    index: "13",
+    title: "CropConnect (কৃষিবাজার)",
+    category: "Next.js · TypeScript",
+    description:
+      "Agricultural marketplace connecting rural farmers in Bangladesh directly with wholesale buyers and consumers to ensure fair crop prices and cut middlemen markups.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "Marketplace", "Vercel"],
+    live: "https://cropconnect-delta.vercel.app",
+    source: "https://github.com/rakibhasanshuvo712-hub/Crop-connect",
+    updated: "Nov 2026",
+  },
+  {
+    id: "bazar-dor",
+    index: "14",
     title: "Bazar Dor (বাজার দর)",
     category: "Next.js · TypeScript",
     description:
@@ -151,10 +257,11 @@ const projectList: Project[] = [
     live: "https://bazar-dor-three.vercel.app/",
     source: "https://github.com/rakibhasanshuvo712-hub/Bazar-Dor",
     featured: true,
+    updated: "Oct 2026",
   },
   {
     id: "fit-log",
-    index: "07",
+    index: "15",
     title: "Fit Log",
     category: "Next.js · TypeScript",
     description:
@@ -162,16 +269,7 @@ const projectList: Project[] = [
     tags: ["Next.js", "React", "TypeScript", "Tailwind", "Vercel"],
     live: "https://fit-log-sandy.vercel.app/",
     source: "https://github.com/rakibhasanshuvo712-hub/fit-log",
-  },
-  {
-    id: "stack-builder",
-    index: "08",
-    title: "Technology Stack Builder",
-    category: "React · TypeScript",
-    description:
-      "Interactive React app for exploring technologies and building a personal stack with add, remove and manage actions.",
-    tags: ["React", "TypeScript", "Tailwind", "Toastify"],
-    source: "https://github.com/rakibhasanshuvo712-hub/Assignment-5",
+    updated: "Sep 2026",
   },
 ];
 
@@ -196,10 +294,36 @@ export type LiveSite = {
   url: string;
   blurb: string;
   accent: string;
+  embedBlocked?: boolean;
 };
 
 // Sites that can be opened in the browser interface below.
 export const liveSites: LiveSite[] = [
+  {
+    id: "banglacli-site",
+    name: "BanglaCLI",
+    domain: "banglacli-website.vercel.app",
+    url: "https://banglacli-website.vercel.app",
+    blurb: "Official website & interactive terminal simulator for BanglaCLI v4.3.1.",
+    accent: "from-emerald-500/70 via-cyan-600/40 to-transparent",
+  },
+  {
+    id: "caresync",
+    name: "CareSync",
+    domain: "caresync-frontend-rho.vercel.app",
+    url: "https://caresync-frontend-rho.vercel.app",
+    blurb: "Role-based telehealth & specialist booking platform with AI triage and SSLCommerz payments.",
+    accent: "from-sky-500/70 via-indigo-600/40 to-transparent",
+    embedBlocked: true,
+  },
+  {
+    id: "sahayata",
+    name: "Sahayata",
+    domain: "frontend-smoky-five-57.vercel.app",
+    url: "https://frontend-smoky-five-57.vercel.app",
+    blurb: "Bilingual direct community support & donation platform (EN / BN).",
+    accent: "from-teal-500/70 via-emerald-600/40 to-transparent",
+  },
   {
     id: "wedplan",
     name: "WedPlan",
@@ -215,6 +339,22 @@ export const liveSites: LiveSite[] = [
     url: "https://borrowbook-client.vercel.app",
     blurb: "Community library to browse, share and borrow books.",
     accent: "from-cyan-500/70 via-blue-600/40 to-transparent",
+  },
+  {
+    id: "wanderlust",
+    name: "Wanderlust",
+    domain: "wanderlust-frontend-psi.vercel.app",
+    url: "https://wanderlust-frontend-psi.vercel.app",
+    blurb: "Curated travel destinations experience built with Next.js & Better Auth.",
+    accent: "from-orange-500/70 via-rose-600/40 to-transparent",
+  },
+  {
+    id: "careercraft",
+    name: "CareerCraft AI",
+    domain: "careercraft-ai-nu.vercel.app",
+    url: "https://careercraft-ai-nu.vercel.app",
+    blurb: "AI-powered ATS CV builder and job circular matchmaker.",
+    accent: "from-violet-500/70 via-fuchsia-600/40 to-transparent",
   },
   {
     id: "bazar-dor",
@@ -238,16 +378,16 @@ export const journey = [
   {
     period: "2024 — Present",
     title: "CSE Student & Self-taught Web Developer",
-    desc: "Studying Computer Science & Engineering while building projects with HTML, CSS, JS, React, Next.js and MongoDB.",
+    desc: "Studying Computer Science & Engineering while shipping full-stack apps with React, Next.js, TypeScript, Node.js and MongoDB.",
   },
   {
-    period: "2026",
-    title: "Full-Stack Projects — Auth, Payments & AI Tools",
-    desc: "Built WedPlan (Stripe, RBAC, admin tooling), BookNook (Better Auth), banglacli, and shipped several apps to Vercel.",
+    period: "Oct — Dec 2026",
+    title: "Full-Stack, AI & Mobile Shipping Sprint",
+    desc: "Launched CareSync (telehealth + SSLCommerz), Sahayata (Fastify + bilingual support), WedPlan, banglacli v4.3.1 on npm and Aegis VPN (Kotlin) — 51 repos & 28 Vercel deployments.",
   },
   {
     period: "Next",
     title: "Goal: Full-Stack Developer",
-    desc: "Deepening Node.js, Express, MongoDB and REST APIs. Open to internships, freelance work and collaborations.",
+    desc: "Deepening production backend architecture, AI tooling and mobile engineering. Open to internships, freelance work and collaborations.",
   },
 ];

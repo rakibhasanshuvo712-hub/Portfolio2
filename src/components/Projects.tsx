@@ -34,11 +34,18 @@ export default function Projects() {
                   <span className="font-black text-white/20">{String(i + 1).padStart(2, "0")}</span>
                 </div>
                 <h3 className="mt-2 text-lg font-extrabold text-white group-hover:text-amber-200">{p.title}</h3>
-                {p.pinned && (
+                {(p.pinned || p.updated) && (
                   <span className="mt-2 flex w-fit flex-wrap items-center gap-2">
-                    <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-amber-200">
-                      Pinned on GitHub
-                    </span>
+                    {p.pinned && (
+                      <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-amber-200">
+                        Pinned on GitHub
+                      </span>
+                    )}
+                    {!p.pinned && p.updated === "Dec 2026" && (
+                      <span className="rounded-full border border-emerald-300/30 bg-emerald-300/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-200">
+                        New
+                      </span>
+                    )}
                     {p.updated && (
                       <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500">
                         Updated {p.updated}

@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Download, MapPin, Star, Zap, Trophy } from "lucide-react";
-import { profile } from "@/data/portfolio";
+import { profile, projects, skillGroups, githubStats } from "@/data/portfolio";
 import { GithubIcon, LinkedinIcon } from "./icons";
 
 const roles = ["Full-Stack Developer", "Next.js Builder", "React Enthusiast", "Problem Solver"];
@@ -115,15 +115,15 @@ export default function Hero() {
               <Star size={14} className="fill-amber-300 text-amber-300" />
               <Star size={14} className="fill-amber-300 text-amber-300" />
               <Star size={14} className="fill-amber-300 text-amber-300" />
-              <span className="ml-1">20 repos on GitHub</span>
+              <span className="ml-1">{githubStats.publicRepos} repos on GitHub</span>
             </div>
           </div>
 
           <div className="mt-8 grid max-w-md grid-cols-3 gap-3">
             {[
-              { n: "8", l: "Projects" },
-              { n: "8", l: "Tech Groups" },
-              { n: "20", l: "Repos" },
+              { n: String(projects.length), l: "Projects" },
+              { n: String(skillGroups.length), l: "Tech Groups" },
+              { n: String(githubStats.publicRepos), l: "Repos" },
             ].map((s) => (
               <div key={s.l} className="glass rounded-2xl px-4 py-3 text-center">
                 <p className="bg-gradient-to-r from-amber-200 to-fuchsia-300 bg-clip-text text-2xl font-black text-transparent">{s.n}</p>
@@ -156,7 +156,7 @@ export default function Hero() {
 
           <div className="glass animate-floaty absolute -left-8 top-10 flex items-center gap-2 rounded-2xl px-4 py-2.5 text-xs font-bold text-white" style={{ animationDelay: "-2s" }}>
             <span className="rounded-lg bg-gradient-to-r from-emerald-400 to-cyan-400 p-1.5 text-slate-950"><Trophy size={14} /></span>
-            WedPlan • Live
+            CareSync • Live
           </div>
           <div className="glass animate-floaty absolute -right-6 top-1/2 flex items-center gap-2 rounded-2xl px-4 py-2.5 text-xs font-bold text-white" style={{ animationDelay: "-3.5s" }}>
             <span className="rounded-lg bg-gradient-to-r from-fuchsia-500 to-violet-500 p-1.5 text-white"><Zap size={14} /></span>

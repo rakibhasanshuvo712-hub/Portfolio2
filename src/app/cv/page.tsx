@@ -66,7 +66,7 @@ export default function CVPage() {
           <div>
             <h2 className="text-xs font-black uppercase tracking-[0.2em] text-fuchsia-700">Summary</h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-700">{cv.summary}</p>
-            <h2 className="mt-6 text-xs font-black uppercase tracking-[0.2em] text-fuchsia-700">Projects — all on GitHub, 2 live</h2>
+            <h2 className="mt-6 text-xs font-black uppercase tracking-[0.2em] text-fuchsia-700">Selected Projects — 51 repos, 28 Vercel apps</h2>
             <div className="mt-3 space-y-4">
               {cv.projects.map((p) => (
                 <div key={p.t} className="rounded-2xl border border-slate-200 bg-slate-50 p-4">

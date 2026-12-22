@@ -35,19 +35,20 @@ story.append(HRFlowable(width="100%", thickness=1.2, color=ACCENT))
 
 story.append(Paragraph("PROFESSIONAL SUMMARY", h2))
 story.append(Paragraph(
-    "Computer Science & Engineering student from Bangladesh focused on modern web development. "
-    "Builds responsive, user-friendly apps with React, Next.js, TypeScript and Tailwind CSS, with growing "
-    "backend skills in Node.js, Express and MongoDB. Shipped live projects on Vercel including a Bengali "
-    "market-price tracker and a fitness app. Open to internships, freelance work and collaborations.",
+    "Computer Science &amp; Engineering student from Bangladesh focused on modern full-stack, AI and mobile development. "
+    "Builds responsive apps with React, Next.js, TypeScript, Tailwind CSS, Express, Fastify and MongoDB. "
+    "Shipped 51 public GitHub repositories and 28 Vercel deployments including CareSync (telehealth), Sahayata "
+    "(bilingual donation platform), WedPlan, BookNook, and banglacli v4.3.1 on npm (4 stars). "
+    "Open to internships, freelance work and collaborations.",
     body))
 
 story.append(Paragraph("TECHNICAL SKILLS", h2))
 skills = [
-    ("<b>Frontend:</b>", "React.js, Next.js, TypeScript, Tailwind CSS, Responsive Design, Framer Motion"),
-    ("<b>Backend:</b>", "Node.js, Express.js, REST APIs, API Integration, Auth & Protected Routes"),
-    ("<b>Database:</b>", "MongoDB, Mongoose, Database Design"),
-    ("<b>Languages:</b>", "JavaScript (ES6+), TypeScript, HTML5, CSS3"),
-    ("<b>Tools:</b>", "Git, GitHub, Vite, VS Code, Vercel, Figma basics"),
+    ("<b>Frontend:</b>", "React.js, Next.js, TypeScript, Tailwind CSS, TanStack Query, Framer Motion, Recharts"),
+    ("<b>Backend:</b>", "Node.js, Express.js, Fastify, REST APIs, Zod, JWT &amp; RBAC, Better Auth, Google OAuth"),
+    ("<b>DB &amp; Payments:</b>", "MongoDB, Mongoose, SQLite, Stripe, SSLCommerz"),
+    ("<b>AI &amp; Mobile:</b>", "Google Gemini API, BYOK CLI Agents, Kotlin, Jetpack Compose, WireGuard"),
+    ("<b>Tools:</b>", "Git, GitHub, npm, Vite, VS Code, Vercel, Responsive Design"),
 ]
 rows = [[Paragraph(k, bold), Paragraph(v, body)] for k, v in skills]
 t = Table(rows, colWidths=[32*mm, 140*mm])
@@ -62,18 +63,20 @@ t.setStyle(TableStyle([
 ]))
 story.append(t)
 
-story.append(Paragraph("PROJECTS (all on GitHub, 2 live on Vercel)", h2))
+story.append(Paragraph("SELECTED PROJECTS (51 GitHub repos · 28 Vercel deployments)", h2))
 projects = [
-    ("Bazar Dor — Bengali Market Price Tracker (Next.js, TypeScript, Tailwind, Auth, Vercel) — LIVE: bazar-dor-three.vercel.app",
-     "Tracks daily prices of rice, lentils, oil, vegetables, fish, meat, eggs & spices. Day-over-day changes, category browsing, per-market comparison, sign-in + profile page."),
-    ("Fit Log — Fitness Workout App (Next.js, React, TypeScript, Tailwind, Vercel) — LIVE: fit-log-sandy.vercel.app",
-     "Explore workouts, view details, create personal plans, save workouts and track completed exercises. Fully responsive."),
-    ("Technology Stack Builder (React, TypeScript, Tailwind, Toastify)",
-     "Interactive app to explore technologies and build a personal stack with add / remove / manage actions."),
-    ("BorrowHub (HTML, CSS, JavaScript, Responsive)",
-     "Book/item borrowing interface with listings and categories. Practices real-world CRUD-style UI flows."),
-    ("PH-A1 Landing Page (HTML, CSS)",
-     "Clean responsive landing page built with pure HTML & CSS."),
+    ("CareSync — Telehealth Booking Platform (Next.js, Express, TS, MongoDB) — LIVE: caresync-frontend-rho.vercel.app",
+     "Role-based healthcare ecosystem with AI-guided triage (Gemini), collision-free slots, SSLCommerz payments, JWT RBAC, Google OAuth and PDF invoices."),
+    ("banglacli — Trilingual AI Coding Agent (TypeScript, CLI, npm v4.3.1, 4 stars) — LIVE: banglacli-website.vercel.app",
+     "Open-source BYOK terminal agent fluent in Bangla, Banglish &amp; English with Build/Plan modes, grep search, image pasting and free Gemini / OpenRouter models."),
+    ("WedPlan — Wedding Planning Marketplace (Next.js 16, Express, MongoDB, Stripe) — LIVE: wedplan-frontend-two.vercel.app",
+     "Multi-role marketplace with vendor studio, customer dashboard, admin governance, Stripe webhooks, booking conflict prevention and 16 integration tests."),
+    ("Sahayata — Community Support Platform (Next.js, Fastify, MongoDB, Zod) — LIVE: frontend-smoky-five-57.vercel.app",
+     "Bilingual (EN/BN) direct donation platform with offer/request feeds, two-party pledge confirmation, messaging and moderation dashboard."),
+    ("BookNook (BorrowBook) &amp; Wanderlust (Next.js, Better Auth, MongoDB) — LIVE on Vercel",
+     "Community library (borrowbook-client.vercel.app) and curated travel experience (wanderlust-frontend-psi.vercel.app) with full-stack auth and responsive UI."),
+    ("Aegis VPN — Android VPN Client (Kotlin, Jetpack Compose, Material 3, WireGuard)",
+     "Android VPN app with 1-tap encrypted DNS-over-HTTPS mode, live query logs, WireGuard tunnel support and Curve25519 key generation."),
 ]
 for title, desc in projects:
     story.append(Paragraph(f"<b>{title}</b>", body))

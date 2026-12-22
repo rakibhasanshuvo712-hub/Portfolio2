@@ -64,7 +64,7 @@ export default function LiveSites() {
               <div className="flex min-w-0 flex-1 items-center gap-2 rounded-lg border border-white/10 bg-black/30 px-3 py-2">
                 <Globe size={14} className="shrink-0 text-cyan-300" />
                 <span className="truncate font-mono text-[11px] text-slate-300 sm:text-xs">{active.domain}</span>
-                {isLoaded && (
+                {isLoaded && !active.embedBlocked && (
                   <button
                     type="button"
                     onClick={() => setReloadKey((key) => key + 1)}
@@ -93,20 +93,36 @@ export default function LiveSites() {
           <div className="relative h-[340px] bg-[#070a16] sm:h-[480px]">
             <div className={`absolute inset-0 bg-gradient-to-br ${active.accent} opacity-30`} aria-hidden="true" />
 
-            {!isLoaded ? (
+            {!isLoaded || active.embedBlocked ? (
               <div className="relative flex h-full flex-col items-center justify-center gap-4 px-6 text-center">
                 <div className="glass flex h-16 w-16 items-center justify-center rounded-2xl">
                   <MonitorPlay size={30} className="text-cyan-200" />
                 </div>
                 <h3 className="text-2xl font-extrabold text-white">{active.name}</h3>
                 <p className="max-w-md text-sm text-slate-300">{active.blurb}</p>
-                <button
-                  type="button"
-                  onClick={() => setLoaded((prev) => ({ ...prev, [active.id]: true }))}
-                  className="btn-shine inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-fuchsia-500 to-violet-600 px-5 py-2.5 text-sm font-bold text-white transition hover:opacity-90"
-                >
-                  <MonitorPlay size={15} /> Load live preview
-                </button>
+                {active.embedBlocked ? (
+                  <>
+                    <a
+                      href={active.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn-shine inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-fuchsia-500 to-violet-600 px-5 py-2.5 text-sm font-bold text-white transition hover:opacity-90"
+                    >
+                      <ExternalLink size={15} /> Launch live site
+                    </a>
+                    <p className="text-[11px] text-slate-400">
+                      This app protects sessions by blocking iframe previews (X-Frame-Options: DENY).
+                    </p>
+                  </>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => setLoaded((prev) => ({ ...prev, [active.id]: true }))}
+                    className="btn-shine inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-fuchsia-500 to-violet-600 px-5 py-2.5 text-sm font-bold text-white transition hover:opacity-90"
+                  >
+                    <MonitorPlay size={15} /> Load live preview
+                  </button>
+                )}
               </div>
             ) : (
               <iframe
@@ -124,8 +140,14 @@ export default function LiveSites() {
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 px-4 py-3 text-[11px] text-slate-400">
             <span className="inline-flex items-center gap-2">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
-              {isLoaded ? "Showing live website" : "Preview ready to load"}
-              <span className="hidden sm:inline">· If a site blocks embedding, use Open site.</span>
+              {active.embedBlocked
+                ? "Opens in a new tab (embedding disabled by site security)"
+                : isLoaded
+                  ? "Showing live website"
+                  : "Preview ready to load"}
+              {!active.embedBlocked && (
+                <span className="hidden sm:inline">· If a site blocks embedding, use Open site.</span>
+              )}
             </span>
             <a
               href={active.url}
