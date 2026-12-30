@@ -1,11 +1,31 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Download, Mail, MapPin, Globe } from "lucide-react";
 import { cv } from "@/data/cv";
 import PrintButton from "@/components/PrintButton";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "CV — Rakib Hasan Shuvo",
-  description: "Interactive CV of Rakib Hasan Shuvo — projects, skills, education.",
+  description:
+    "Interactive CV of Rakib Hasan Shuvo — projects, skills, education, and startup experience as Co-Founder & CTO at MavroNex Solutions.",
+  alternates: {
+    canonical: "/cv",
+  },
+  openGraph: {
+    title: "CV — Rakib Hasan Shuvo",
+    description:
+      "Interactive CV of Rakib Hasan Shuvo — 54 GitHub repos, 30 Vercel deployments, full-stack, AI & mobile projects.",
+    url: "/cv",
+    type: "profile",
+    images: ["/profile.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CV — Rakib Hasan Shuvo",
+    description:
+      "Interactive CV of Rakib Hasan Shuvo — projects, skills, education, and MavroNex Solutions.",
+    images: ["/profile.jpg"],
+  },
 };
 
 export default function CVPage() {
@@ -66,7 +86,7 @@ export default function CVPage() {
           <div>
             <h2 className="text-xs font-black uppercase tracking-[0.2em] text-fuchsia-700">Summary</h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-700">{cv.summary}</p>
-            <h2 className="mt-6 text-xs font-black uppercase tracking-[0.2em] text-fuchsia-700">Selected Projects — 51 repos, 28 Vercel apps</h2>
+            <h2 className="mt-6 text-xs font-black uppercase tracking-[0.2em] text-fuchsia-700">Selected Projects — 54 repos, 30 Vercel apps</h2>
             <div className="mt-3 space-y-4">
               {cv.projects.map((p) => (
                 <div key={p.t} className="rounded-2xl border border-slate-200 bg-slate-50 p-4">
