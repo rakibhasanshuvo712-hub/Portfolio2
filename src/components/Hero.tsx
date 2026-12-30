@@ -1,25 +1,27 @@
 "use client";
 import { useEffect, useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, Download, MapPin, Star, Zap, Trophy } from "lucide-react";
 import { profile, projects, skillGroups, githubStats } from "@/data/portfolio";
 import { GithubIcon, LinkedinIcon } from "./icons";
 
-const roles = ["Full-Stack Developer", "Next.js Builder", "React Enthusiast", "Problem Solver"];
+const roles = ["Full-Stack Developer", "Next.js Builder", "MavroNex CTO", "Problem Solver"];
 
 function useTypewriter(words: string[]) {
-  const [text, setText] = useState("");
+  const [text, setText] = useState(words[0]);
   const [wi, setWi] = useState(0);
-  const [deleting, setDeleting] = useState(false);
+  const [deleting, setDeleting] = useState(true);
 
   useEffect(() => {
     const word = words[wi % words.length];
-    const speed = deleting ? 40 : 85;
+    const delay = text === word && deleting ? 1400 : deleting ? 40 : 85;
     const t = setTimeout(() => {
       if (!deleting) {
         const next = word.slice(0, text.length + 1);
         setText(next);
-        if (next === word) setTimeout(() => setDeleting(true), 1100);
+        if (next === word) setDeleting(true);
       } else {
         const next = word.slice(0, text.length - 1);
         setText(next);
@@ -28,7 +30,7 @@ function useTypewriter(words: string[]) {
           setWi((v) => v + 1);
         }
       }
-    }, speed);
+    }, delay);
     return () => clearTimeout(t);
   }, [text, wi, deleting, words]);
 
@@ -43,7 +45,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative overflow-hidden pt-36 pb-10 sm:pt-44">
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 lg:grid-cols-[1.15fr_0.85fr]">
-        <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+        <motion.div initial={{ opacity: 1, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-amber-300/10 px-4 py-1.5 text-xs font-semibold text-amber-200">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
@@ -80,12 +82,12 @@ export default function Hero() {
               View Projects
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
             </a>
-            <a
+            <Link
               href="/cv"
               className="glass inline-flex items-center gap-2 rounded-2xl px-7 py-3.5 text-sm font-bold text-white transition hover:border-amber-300/50 hover:text-amber-200"
             >
               <Download size={16} /> View Smart CV
-            </a>
+            </Link>
             <a
               href="/Rakib-Hasan-Shuvo-CV.pdf"
               download
@@ -104,7 +106,7 @@ export default function Hero() {
                 key={label}
                 href={href}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label={label}
                 className="glass rounded-2xl p-3.5 text-slate-200 transition hover:scale-110 hover:text-amber-200"
               >
@@ -143,8 +145,15 @@ export default function Hero() {
           <div className="ring-conic animate-spin-slow absolute -inset-3 rounded-[2.5rem] opacity-70 blur-[6px]" />
           <div className="absolute -inset-3 rounded-[2.5rem] bg-[#06040f]" style={{ inset: "2px" }} />
           <div className="animate-floaty relative overflow-hidden rounded-[2.2rem] border border-white/20">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/profile.jpg" alt={profile.name} className="h-[30rem] w-full object-cover object-top" />
+            <Image
+              src="/profile.jpg"
+              alt={`${profile.name} — Full-Stack Developer & CTO at MavroNex Solutions`}
+              width={1372}
+              height={1147}
+              sizes="(max-width: 1024px) 384px, 384px"
+              preload
+              className="h-[30rem] w-full object-cover object-top"
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-[#06040f] via-transparent to-transparent" />
             <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-white/15 bg-black/55 p-4 backdrop-blur-xl">
               <p className="text-sm font-extrabold text-white">Rakib Hasan Shuvo</p>

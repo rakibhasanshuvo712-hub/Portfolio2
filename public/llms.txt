@@ -1,0 +1,23 @@
+# Rakib Hasan Shuvo
+
+> CSE student from Savar, Dhaka, Bangladesh & Co-Founder / CTO at MavroNex Solutions. Builds full-stack web, AI, SaaS, CLI, and Android apps with Next.js, TypeScript, React, Tailwind CSS, Node.js, Express, Fastify, Python, MongoDB, PostgreSQL, and Kotlin.
+
+- Portfolio: https://rakib-portfolio-taupe.vercel.app
+- Interactive CV: https://rakib-portfolio-taupe.vercel.app/cv
+- PDF Resume: https://rakib-portfolio-taupe.vercel.app/Rakib-Hasan-Shuvo-CV.pdf
+- GitHub (54 public repos): https://github.com/rakibhasanshuvo712-hub
+- LinkedIn: https://www.linkedin.com/in/rakib-hasan-shuvo-7110ba407
+- Email: rakibhasanshuvo7171@gmail.com
+
+## Flagship Projects (30 Vercel Deployments)
+
+- [MavroNex Solutions](https://mavronex-solutions.vercel.app): Software engineering, SaaS, AI/ML & digital product startup based in Dhaka, Bangladesh (Co-Founder & CTO).
+- [MavroFlow](https://mavroflow-frontend.vercel.app): Multi-tenant, no-code AI automation & AI agent builder SaaS (Python, Next.js, 12 templates, Swagger API).
+- [WebDoctor (SiteSastho)](https://sitesastho.vercel.app): Free website health, Speed, HTTPS, Mobile, SEO, TTFB & Security Headers checker with AI-generated Bangla summaries.
+- [CareSync](https://caresync-frontend-rho.vercel.app): Role-based telehealth & specialist booking platform with Gemini AI triage, SSLCommerz payments, and PDF invoices.
+- [banglacli](https://www.npmjs.com/package/banglacli): Open-source trilingual (Bangla, Banglish, English) BYOK terminal coding agent on npm (v4.3.1, 4 GitHub stars). Website: https://banglacli-website.vercel.app
+- [Sahayata](https://frontend-smoky-five-57.vercel.app): Bilingual (EN/BN) direct community support & donation platform.
+- [WedPlan](https://wedplan-frontend-two.vercel.app): Multi-role wedding planning marketplace with Stripe upgrades and Express/MongoDB API.
+- [BookNook (BorrowBook)](https://borrowbook-client.vercel.app): Community book-sharing and library web app.
+- [Wanderlust](https://wanderlust-frontend-psi.vercel.app): Curated travel experience built with Next.js 16, Better Auth, and MongoDB.
+- [Aegis VPN](https://github.com/rakibhasanshuvo712-hub/vpn-apk): Android VPN client built with Kotlin, Jetpack Compose, and WireGuard.

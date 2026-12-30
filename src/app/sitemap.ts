@@ -10,13 +10,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "weekly",
       priority: 1,
-      images: [`${SITE_URL}/profile.jpg`],
+      images: [`${SITE_URL}/profile.jpg`, `${SITE_URL}/opengraph-image`],
     },
     {
       url: `${SITE_URL}/cv`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/Rakib-Hasan-Shuvo-CV.pdf`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
   ];
 }

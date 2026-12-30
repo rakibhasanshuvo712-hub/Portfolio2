@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 import { journey } from "@/data/portfolio";
@@ -28,9 +29,9 @@ export default function Journey() {
             </h3>
             <p className="mt-1 text-sm text-slate-400">Download my CV — skills, projects and experience in one page.</p>
           </div>
-          <a href="/cv" className="mt-5 inline-block rounded-2xl bg-gradient-to-r from-amber-300 via-fuchsia-500 to-violet-600 px-8 py-3.5 text-sm font-black text-white shadow-[0_8px_40px_rgba(217,70,239,0.5)] transition hover:scale-105 sm:mt-0">
+          <Link href="/cv" className="mt-5 inline-block rounded-2xl bg-gradient-to-r from-amber-300 via-fuchsia-500 to-violet-600 px-8 py-3.5 text-sm font-black text-white shadow-[0_8px_40px_rgba(217,70,239,0.5)] transition hover:scale-105 sm:mt-0">
             View Smart CV →
-          </a>
+          </Link>
         </Reveal>
       </div>
     </section>

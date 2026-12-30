@@ -11,21 +11,25 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 const description =
-  "Portfolio of Rakib Hasan Shuvo — CSE student from Bangladesh, Co-Founder & CTO at MavroNex Solutions, building MavroFlow, WebDoctor, CareSync, Sahayata, WedPlan, BookNook, banglacli and modern web, AI & mobile apps.";
+  "Rakib Hasan Shuvo is a CSE student & Co-Founder/CTO at MavroNex Solutions building MavroFlow, WebDoctor, CareSync, WedPlan, banglacli & AI web apps.";
 
 export const viewport: Viewport = {
   themeColor: "#06040f",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  applicationName: `${SITE_NAME} Portfolio`,
   title: {
-    default: "Rakib Hasan Shuvo — Full-Stack Developer & CTO at MavroNex Solutions",
+    default: "Rakib Hasan Shuvo | Full-Stack Developer & MavroNex CTO",
     template: "%s | Rakib Hasan Shuvo",
   },
   description,
   keywords: [
     "Rakib Hasan Shuvo",
+    "Rakib Shuvo",
     "Full-Stack Developer Bangladesh",
     "Next.js Developer",
     "TypeScript Developer",
@@ -39,6 +43,7 @@ export const metadata: Metadata = {
     "Sahayata",
     "WedPlan",
     "BookNook",
+    "Aegis VPN",
     "CSE Student Portfolio",
     "Savar Dhaka Developer",
   ],
@@ -46,30 +51,26 @@ export const metadata: Metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   category: "technology",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Rakib Hasan Shuvo — Full-Stack Developer Portfolio",
+    title: "Rakib Hasan Shuvo | Full-Stack Developer & MavroNex CTO",
     description,
     url: SITE_URL,
     siteName: SITE_NAME,
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "/profile.jpg",
-        width: 800,
-        height: 800,
-        alt: "Rakib Hasan Shuvo — Full-Stack Developer",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rakib Hasan Shuvo — Full-Stack Developer Portfolio",
+    title: "Rakib Hasan Shuvo | Full-Stack Developer & MavroNex CTO",
     description,
-    images: ["/profile.jpg"],
   },
   robots: {
     index: true,
@@ -91,10 +92,21 @@ const jsonLd = {
       "@type": "Person",
       "@id": `${SITE_URL}/#person`,
       name: profile.name,
+      alternateName: ["Rakib Shuvo", "RHS"],
       url: SITE_URL,
-      image: `${SITE_URL}/profile.jpg`,
+      image: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/profile.jpg`,
+        width: 1372,
+        height: 1147,
+      },
       email: `mailto:${profile.email}`,
       jobTitle: "Full-Stack Developer & Co-Founder / CTO",
+      description,
+      nationality: {
+        "@type": "Country",
+        name: "Bangladesh",
+      },
       worksFor: {
         "@type": "Organization",
         name: "MavroNex Solutions",
@@ -103,21 +115,33 @@ const jsonLd = {
       address: {
         "@type": "PostalAddress",
         addressLocality: "Savar, Dhaka",
+        addressRegion: "Dhaka",
         addressCountry: "BD",
       },
-      sameAs: [profile.github, profile.linkedin, profile.instagram],
+      sameAs: [
+        profile.github,
+        profile.linkedin,
+        profile.instagram,
+        "https://www.npmjs.com/package/banglacli",
+        "https://mavronex-solutions.vercel.app",
+      ],
+      knowsLanguage: ["English", "Bengali"],
       knowsAbout: [
         "Next.js",
         "React",
         "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
         "Node.js",
         "Express.js",
         "Fastify",
+        "Python",
         "MongoDB",
         "PostgreSQL",
-        "Tailwind CSS",
         "AI Agents",
+        "Google Gemini API",
         "Kotlin",
+        "Jetpack Compose",
       ],
     },
     {
@@ -127,6 +151,7 @@ const jsonLd = {
       url: SITE_URL,
       description,
       author: { "@id": `${SITE_URL}/#person` },
+      publisher: { "@id": `${SITE_URL}/#person` },
       inLanguage: "en",
     },
   ],

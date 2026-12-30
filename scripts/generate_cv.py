@@ -12,15 +12,15 @@ GRAY = HexColor("#4b5563")
 LIGHT_BG = HexColor("#f5f3ff")
 
 out = "public/Rakib-Hasan-Shuvo-CV.pdf"
-doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=18*mm, rightMargin=18*mm, topMargin=14*mm, bottomMargin=14*mm)
+doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=15*mm, rightMargin=15*mm, topMargin=11*mm, bottomMargin=11*mm)
 
-h1 = ParagraphStyle("h1", fontSize=22, leading=26, textColor=DARK, fontName="Helvetica-Bold", alignment=TA_CENTER)
-sub = ParagraphStyle("sub", fontSize=11, leading=14, textColor=ACCENT, fontName="Helvetica-Bold", alignment=TA_CENTER)
-contact = ParagraphStyle("contact", fontSize=8.5, leading=12, textColor=GRAY, fontName="Helvetica", alignment=TA_CENTER)
-h2 = ParagraphStyle("h2", fontSize=11, leading=14, textColor=ACCENT, fontName="Helvetica-Bold", spaceBefore=10, spaceAfter=4)
-body = ParagraphStyle("body", fontSize=9, leading=13, textColor=DARK, fontName="Helvetica", alignment=TA_LEFT)
+h1 = ParagraphStyle("h1", fontSize=19, leading=22, textColor=DARK, fontName="Helvetica-Bold", alignment=TA_CENTER)
+sub = ParagraphStyle("sub", fontSize=10, leading=13, textColor=ACCENT, fontName="Helvetica-Bold", alignment=TA_CENTER)
+contact = ParagraphStyle("contact", fontSize=8, leading=10.5, textColor=GRAY, fontName="Helvetica", alignment=TA_CENTER)
+h2 = ParagraphStyle("h2", fontSize=9.5, leading=12, textColor=ACCENT, fontName="Helvetica-Bold", spaceBefore=7, spaceAfter=2.5)
+body = ParagraphStyle("body", fontSize=8.1, leading=11, textColor=DARK, fontName="Helvetica", alignment=TA_LEFT)
 bold = ParagraphStyle("bold", parent=body, fontName="Helvetica-Bold")
-small = ParagraphStyle("small", fontSize=8.5, leading=12, textColor=GRAY, fontName="Helvetica")
+small = ParagraphStyle("small", fontSize=7.7, leading=10.2, textColor=GRAY, fontName="Helvetica")
 
 story = []
 story.append(Paragraph("Rakib Hasan Shuvo", h1))
@@ -35,23 +35,22 @@ story.append(HRFlowable(width="100%", thickness=1.2, color=ACCENT))
 
 story.append(Paragraph("PROFESSIONAL SUMMARY", h2))
 story.append(Paragraph(
-    "Computer Science &amp; Engineering student from Bangladesh focused on modern full-stack, AI and mobile development. "
-    "Builds responsive apps with React, Next.js, TypeScript, Tailwind CSS, Express, Fastify and MongoDB. "
-    "Shipped 51 public GitHub repositories and 28 Vercel deployments including CareSync (telehealth), Sahayata "
-    "(bilingual donation platform), WedPlan, BookNook, and banglacli v4.3.1 on npm (4 stars). "
-    "Open to internships, freelance work and collaborations.",
+    "Computer Science &amp; Engineering student from Bangladesh &amp; Co-Founder / CTO at MavroNex Solutions focused on modern full-stack, AI, SaaS and mobile development. "
+    "Builds responsive apps with React, Next.js, TypeScript, Tailwind CSS, Express, Fastify, Python and MongoDB/PostgreSQL. "
+    "Shipped 54 public GitHub repositories and 30 Vercel deployments including MavroFlow, WebDoctor, CareSync, Sahayata, "
+    "WedPlan, BookNook, and banglacli v4.3.1 on npm (4 stars). Open to internships, freelance work and collaborations.",
     body))
 
 story.append(Paragraph("TECHNICAL SKILLS", h2))
 skills = [
     ("<b>Frontend:</b>", "React.js, Next.js, TypeScript, Tailwind CSS, TanStack Query, Framer Motion, Recharts"),
     ("<b>Backend:</b>", "Node.js, Express.js, Fastify, REST APIs, Zod, JWT &amp; RBAC, Better Auth, Google OAuth"),
-    ("<b>DB &amp; Payments:</b>", "MongoDB, Mongoose, SQLite, Stripe, SSLCommerz"),
-    ("<b>AI &amp; Mobile:</b>", "Google Gemini API, BYOK CLI Agents, Kotlin, Jetpack Compose, WireGuard"),
+    ("<b>DB &amp; Payments:</b>", "MongoDB, Mongoose, PostgreSQL (Neon), Drizzle, SQLite, Stripe, SSLCommerz"),
+    ("<b>AI &amp; Mobile:</b>", "Google Gemini API, Python, BYOK CLI Agents, Kotlin, Jetpack Compose, WireGuard"),
     ("<b>Tools:</b>", "Git, GitHub, npm, Vite, VS Code, Vercel, Responsive Design"),
 ]
 rows = [[Paragraph(k, bold), Paragraph(v, body)] for k, v in skills]
-t = Table(rows, colWidths=[32*mm, 140*mm])
+t = Table(rows, colWidths=[31*mm, 149*mm])
 t.setStyle(TableStyle([
     ("BACKGROUND", (0, 0), (-1, -1), LIGHT_BG),
     ("ROUNDEDCORNERS", [4, 4, 4, 4]),
@@ -63,8 +62,14 @@ t.setStyle(TableStyle([
 ]))
 story.append(t)
 
-story.append(Paragraph("SELECTED PROJECTS (51 GitHub repos · 28 Vercel deployments)", h2))
+story.append(Paragraph("SELECTED PROJECTS (54 GitHub repos · 30 Vercel deployments)", h2))
 projects = [
+    ("MavroNex Solutions — Startup Website (Next.js 15, TypeScript, Tailwind) — LIVE: mavronex-solutions.vercel.app",
+     "Official platform for MavroNex Solutions (Co-Founder &amp; CTO), a software engineering, SaaS, AI/ML and digital product startup based in Dhaka, Bangladesh."),
+    ("MavroFlow — No-Code AI Automation SaaS (Python, Next.js, Multi-Tenant) — LIVE: mavroflow-frontend.vercel.app",
+     "Web-based AI automation and agent builder SaaS with 12 templates, guided builder, natural-language Describe Mode and live Swagger API docs."),
+    ("WebDoctor (SiteSastho) — Website Health Checker (Next.js, Neon Postgres, Drizzle) — LIVE: sitesastho.vercel.app",
+     "Free website health checker auditing Speed, HTTPS, Mobile, SEO, TTFB &amp; Security Headers with AI-generated Bangla summaries."),
     ("CareSync — Telehealth Booking Platform (Next.js, Express, TS, MongoDB) — LIVE: caresync-frontend-rho.vercel.app",
      "Role-based healthcare ecosystem with AI-guided triage (Gemini), collision-free slots, SSLCommerz payments, JWT RBAC, Google OAuth and PDF invoices."),
     ("banglacli — Trilingual AI Coding Agent (TypeScript, CLI, npm v4.3.1, 4 stars) — LIVE: banglacli-website.vercel.app",
@@ -81,7 +86,7 @@ projects = [
 for title, desc in projects:
     story.append(Paragraph(f"<b>{title}</b>", body))
     story.append(Paragraph(f"&nbsp;&nbsp;&bull; {desc}", small))
-    story.append(Spacer(1, 2))
+    story.append(Spacer(1, 1.5))
 
 story.append(Paragraph("EDUCATION", h2))
 story.append(Paragraph("<b>B.Sc. in Computer Science & Engineering — Ongoing</b>, Bangladesh", body))

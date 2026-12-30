@@ -30,7 +30,7 @@ export default function LiveSites() {
       <Reveal>
         <div className="glass overflow-hidden rounded-2xl shadow-[0_24px_80px_rgba(0,0,0,0.45)]">
           {/* site tabs */}
-          <div className="flex flex-wrap gap-2 border-b border-white/10 px-3 py-3 sm:px-5">
+          <div role="tablist" aria-label="Live deployed projects" className="flex flex-wrap gap-2 border-b border-white/10 px-3 py-3 sm:px-5">
             {liveSites.map((site) => {
               const selected = site.id === active.id;
               return (
@@ -79,7 +79,7 @@ export default function LiveSites() {
               <a
                 href={active.url}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="shrink-0 rounded-lg border border-white/15 px-3 py-2 text-xs font-bold text-white transition hover:bg-white/10"
                 aria-label={`Open ${active.name} in a new tab`}
               >
@@ -105,7 +105,7 @@ export default function LiveSites() {
                     <a
                       href={active.url}
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="btn-shine inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-fuchsia-500 to-violet-600 px-5 py-2.5 text-sm font-bold text-white transition hover:opacity-90"
                     >
                       <ExternalLink size={15} /> Launch live site
@@ -152,7 +152,7 @@ export default function LiveSites() {
             <a
               href={active.url}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-bold text-cyan-200 hover:text-cyan-100"
             >
               Visit {active.domain} <ArrowUpRight size={12} />

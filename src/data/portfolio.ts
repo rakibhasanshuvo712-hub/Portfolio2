@@ -13,13 +13,14 @@ export const profile = {
 };
 
 export const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Live Sites", href: "#sites" },
-  { label: "Journey", href: "#journey" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/#home" },
+  { label: "About", href: "/#about" },
+  { label: "Skills", href: "/#skills" },
+  { label: "Projects", href: "/#projects" },
+  { label: "Live Sites", href: "/#sites" },
+  { label: "Journey", href: "/#journey" },
+  { label: "CV", href: "/cv" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const githubStats = {

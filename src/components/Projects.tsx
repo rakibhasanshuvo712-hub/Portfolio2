@@ -18,7 +18,7 @@ export default function Projects() {
     <section id="projects" className="mx-auto max-w-6xl px-5 py-20">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <SectionHeading kicker="Selected work" title="Projects that pop" desc="Pinned GitHub repositories and other projects I built while learning full-stack development." />
-        <a href={`${profile.github}?tab=repositories`} target="_blank" rel="noreferrer" className="glass mb-10 inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold text-amber-200 hover:text-amber-100">
+        <a href={`${profile.github}?tab=repositories`} target="_blank" rel="noopener noreferrer" className="glass mb-10 inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold text-amber-200 hover:text-amber-100">
           View all on GitHub <ArrowUpRight size={16} />
         </a>
       </div>
@@ -61,11 +61,11 @@ export default function Projects() {
                 </div>
                 <div className="mt-5 flex gap-2">
                   {p.live && (
-                    <a href={p.live} target="_blank" rel="noreferrer" className="inline-flex flex-1 items-center justify-center gap-1 rounded-xl bg-gradient-to-r from-fuchsia-500 to-violet-600 px-3 py-2 text-xs font-bold text-white hover:opacity-90">
+                    <a href={p.live} target="_blank" rel="noopener noreferrer" aria-label={`Open live demo of ${p.title}`} className="inline-flex flex-1 items-center justify-center gap-1 rounded-xl bg-gradient-to-r from-fuchsia-500 to-violet-600 px-3 py-2 text-xs font-bold text-white hover:opacity-90">
                       Live <ArrowUpRight size={13} />
                     </a>
                   )}
-                  <a href={p.source} target="_blank" rel="noreferrer" className="inline-flex flex-1 items-center justify-center gap-1 rounded-xl border border-white/15 px-3 py-2 text-xs font-bold text-white hover:bg-white/10">
+                  <a href={p.source} target="_blank" rel="noopener noreferrer" aria-label={`View source code for ${p.title} on GitHub`} className="inline-flex flex-1 items-center justify-center gap-1 rounded-xl border border-white/15 px-3 py-2 text-xs font-bold text-white hover:bg-white/10">
                     <GithubIcon size={13} /> Code
                   </a>
                 </div>
