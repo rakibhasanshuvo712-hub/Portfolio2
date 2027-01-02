@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/site";
 import PrintButton from "@/components/PrintButton";
 
 const cvDescription =
-  "Interactive CV of Rakib Hasan Shuvo — Co-Founder & CTO at MavroNex Solutions. 54 GitHub repos, 30 Vercel apps, skills in Next.js, TypeScript, AI & Node.js.";
+  "Interactive CV of Rakib Hasan Shuvo — Full-Stack Developer from Bangladesh building web apps, dashboards & business software with React, Next.js, TypeScript, Node.js, PostgreSQL & MongoDB.";
 
 export const metadata: Metadata = {
   title: "Curriculum Vitae (CV)",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Rakib Hasan Shuvo — Full-Stack Developer & Co-Founder/CTO at MavroNex Solutions",
+        alt: "Rakib Hasan Shuvo, Full-Stack Developer",
       },
     ],
   },

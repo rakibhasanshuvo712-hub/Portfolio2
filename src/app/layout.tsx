@@ -11,7 +11,7 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 const description =
-  "Rakib Hasan Shuvo is a CSE student & Co-Founder/CTO at MavroNex Solutions building MavroFlow, WebDoctor, CareSync, WedPlan, banglacli & AI web apps.";
+  "Rakib Hasan Shuvo is a Full-Stack Developer from Bangladesh building web applications, dashboards, and business software with React, Next.js, TypeScript, Node.js, Express, PostgreSQL, and MongoDB.";
 
 export const viewport: Viewport = {
   themeColor: "#06040f",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: `${SITE_NAME} Portfolio`,
   title: {
-    default: "Rakib Hasan Shuvo | Full-Stack Developer & MavroNex CTO",
+    default: "Rakib Hasan Shuvo | Full-Stack Developer — React, Next.js & Node.js",
     template: "%s | Rakib Hasan Shuvo",
   },
   description,
@@ -34,7 +34,12 @@ export const metadata: Metadata = {
     "Next.js Developer",
     "TypeScript Developer",
     "React Developer",
-    "MavroNex Solutions",
+    "Node.js Developer",
+    "PostgreSQL",
+    "MongoDB",
+    "Web Application Developer",
+    "Dashboard Developer",
+    "Business Software Bangladesh",
     "MavroFlow",
     "WebDoctor",
     "SiteSastho",
@@ -60,7 +65,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Rakib Hasan Shuvo | Full-Stack Developer & MavroNex CTO",
+    title: "Rakib Hasan Shuvo | Full-Stack Developer — React, Next.js & Node.js",
     description,
     url: SITE_URL,
     siteName: SITE_NAME,
@@ -69,7 +74,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rakib Hasan Shuvo | Full-Stack Developer & MavroNex CTO",
+    title: "Rakib Hasan Shuvo | Full-Stack Developer — React, Next.js & Node.js",
     description,
   },
   robots: {
@@ -104,16 +109,11 @@ const jsonLd = {
         height: 1147,
       },
       email: `mailto:${profile.email}`,
-      jobTitle: "Full-Stack Developer & Co-Founder / CTO",
+      jobTitle: "Full-Stack Developer",
       description,
       nationality: {
         "@type": "Country",
         name: "Bangladesh",
-      },
-      worksFor: {
-        "@type": "Organization",
-        name: "MavroNex Solutions",
-        url: "https://mavronex-solutions.vercel.app",
       },
       address: {
         "@type": "PostalAddress",
@@ -126,7 +126,6 @@ const jsonLd = {
         profile.linkedin,
         profile.instagram,
         "https://www.npmjs.com/package/banglacli",
-        "https://mavronex-solutions.vercel.app",
       ],
       knowsLanguage: ["English", "Bengali"],
       knowsAbout: [

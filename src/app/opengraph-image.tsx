@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 export const alt =
-  "Rakib Hasan Shuvo — Full-Stack Developer & Co-Founder/CTO at MavroNex Solutions";
+  "Rakib Hasan Shuvo — Full-Stack Developer (React, Next.js & Node.js)";
 export const size = {
   width: 1200,
   height: 630,
@@ -97,7 +97,7 @@ export default async function Image() {
               marginBottom: 26,
             }}
           >
-            Co-Founder & CTO · MavroNex Solutions
+            Full-Stack Developer · Bangladesh
           </div>
 
           <div
@@ -130,8 +130,8 @@ export default async function Image() {
               color: "#cbd5e1",
             }}
           >
-            Full-Stack Developer building Next.js, TypeScript, AI & SaaS apps
-            from Dhaka, Bangladesh.
+            Full-Stack Developer building web apps, dashboards & business
+            software with React, Next.js, TypeScript & Node.js.
           </div>
 
           <div

@@ -1,6 +1,6 @@
 # Rakib Hasan Shuvo
 
-> CSE student from Savar, Dhaka, Bangladesh & Co-Founder / CTO at MavroNex Solutions. Builds full-stack web, AI, SaaS, CLI, and Android apps with Next.js, TypeScript, React, Tailwind CSS, Node.js, Express, Fastify, Python, MongoDB, PostgreSQL, and Kotlin.
+> Full-Stack Developer and CSE student from Savar, Dhaka, Bangladesh. Builds web applications, dashboards, business software, AI, SaaS, CLI, and Android apps with React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, Fastify, Python, PostgreSQL, MongoDB, and Kotlin.
 
 - Portfolio: https://rakib-portfolio-taupe.vercel.app
 - Interactive CV: https://rakib-portfolio-taupe.vercel.app/cv
@@ -11,7 +11,6 @@
 
 ## Flagship Projects (30 Vercel Deployments)
 
-- [MavroNex Solutions](https://mavronex-solutions.vercel.app): Software engineering, SaaS, AI/ML & digital product startup based in Dhaka, Bangladesh (Co-Founder & CTO).
 - [MavroFlow](https://mavroflow-frontend.vercel.app): Multi-tenant, no-code AI automation & AI agent builder SaaS (Python, Next.js, 12 templates, Swagger API).
 - [WebDoctor (SiteSastho)](https://sitesastho.vercel.app): Free website health, Speed, HTTPS, Mobile, SEO, TTFB & Security Headers checker with AI-generated Bangla summaries.
 - [CareSync](https://caresync-frontend-rho.vercel.app): Role-based telehealth & specialist booking platform with Gemini AI triage, SSLCommerz payments, and PDF invoices.

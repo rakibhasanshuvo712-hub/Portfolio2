@@ -7,7 +7,7 @@ import { ArrowRight, Download, MapPin, Star, Zap, Trophy } from "lucide-react";
 import { profile, projects, skillGroups, githubStats } from "@/data/portfolio";
 import { GithubIcon, LinkedinIcon } from "./icons";
 
-const roles = ["Full-Stack Developer", "Next.js Builder", "MavroNex CTO", "Problem Solver"];
+const roles = ["Full-Stack Developer", "Next.js Builder", "Node.js Developer", "Problem Solver"];
 
 function useTypewriter(words: string[]) {
   const [text, setText] = useState(words[0]);
@@ -147,7 +147,7 @@ export default function Hero() {
           <div className="animate-floaty relative overflow-hidden rounded-[2.2rem] border border-white/20">
             <Image
               src="/profile.jpg"
-              alt={`${profile.name} — Full-Stack Developer & CTO at MavroNex Solutions`}
+              alt="Rakib Hasan Shuvo, Full-Stack Developer"
               width={1372}
               height={1147}
               sizes="(max-width: 1024px) 384px, 384px"

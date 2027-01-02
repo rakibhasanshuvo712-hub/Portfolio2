@@ -1,7 +1,7 @@
 import OpenGraphImage from "./opengraph-image";
 
 export const alt =
-  "Rakib Hasan Shuvo — Full-Stack Developer & Co-Founder/CTO at MavroNex Solutions";
+  "Rakib Hasan Shuvo — Full-Stack Developer (React, Next.js & Node.js)";
 export const size = {
   width: 1200,
   height: 630,

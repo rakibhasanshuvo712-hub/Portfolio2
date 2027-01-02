@@ -23,11 +23,11 @@ export default function About() {
     <section id="about" className="relative mx-auto max-w-6xl px-5 py-20">
       <div className="pointer-events-none absolute left-1/2 top-0 -z-10 h-72 w-[36rem] -translate-x-1/2 rounded-full bg-violet-700/15 blur-[100px]" />
       <div className="grid items-start gap-10 lg:grid-cols-[1.05fr_0.95fr]">
-        <div>
+        <div className="min-w-0">
           <SectionHeading
             kicker="About me"
             title="Code, curiosity & clean interfaces."
-            desc="I’m Rakib Hasan Shuvo, a CSE student from Bangladesh and Co-Founder & CTO at MavroNex Solutions turning ideas into live web, AI, SaaS and mobile apps — including MavroFlow, WebDoctor, CareSync, Sahayata, WedPlan, BookNook, banglacli and more."
+            desc="I’m Rakib Hasan Shuvo, a CSE student and full-stack developer from Bangladesh building web applications, dashboards, and business software with React, Next.js, TypeScript, Node.js, Express, PostgreSQL, and MongoDB — including MavroFlow, WebDoctor, CareSync, Sahayata, WedPlan, BookNook, banglacli and more."
           />
           <Reveal delay={0.05}>
             <blockquote className="glass relative overflow-hidden rounded-2xl p-5 text-sm leading-relaxed text-slate-300">
@@ -53,8 +53,8 @@ export default function About() {
         </div>
 
         {/* code window instead of photo */}
-        <Reveal delay={0.1}>
-          <div className="relative">
+        <Reveal delay={0.1} className="min-w-0">
+          <div className="relative min-w-0">
             <div className="ring-conic absolute -inset-1.5 rounded-[1.8rem] opacity-40 blur-[10px]" />
             <div className="relative overflow-hidden rounded-[1.6rem] border border-white/15 bg-[#0a0618]/95 shadow-2xl backdrop-blur-xl">
               <div className="flex items-center gap-2 border-b border-white/10 px-5 py-3.5">
@@ -73,7 +73,7 @@ export default function About() {
                   {"  "}base: <span className="text-amber-200">&quot;Savar, Dhaka 🇧🇩&quot;</span>,{"\n"}
                   {"  "}focus: [<span className="text-emerald-300">&quot;React&quot;</span>, <span className="text-emerald-300">&quot;Next.js&quot;</span>, <span className="text-emerald-300">&quot;TypeScript&quot;</span>],{"\n"}
                   {"  "}backend: <span className="text-amber-200">&quot;Express + Fastify + MongoDB ⚡&quot;</span>,{"\n"}
-                  {"  "}shipped: <span className="text-cyan-300">[&quot;MavroNex&quot;, &quot;MavroFlow&quot;, &quot;WebDoctor&quot;, &quot;CareSync&quot;]</span>,{"\n"}
+                  {"  "}shipped: <span className="text-cyan-300">[&quot;MavroFlow&quot;, &quot;WebDoctor&quot;, &quot;CareSync&quot;, &quot;WedPlan&quot;]</span>,{"\n"}
                   {"  "}motto: <span className="text-amber-200">&quot;learn by shipping 🚀&quot;</span>,{"\n"}
                   {"  "}hireable: <span className="text-fuchsia-400">true</span>{"\n"}
                   <span className="text-slate-300">{"}"}</span>;

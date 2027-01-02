@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Rakib Hasan Shuvo — Full-Stack Developer Portfolio",
     short_name: "Rakib Portfolio",
     description:
-      "Portfolio of Rakib Hasan Shuvo — CSE student, Co-Founder & CTO at MavroNex Solutions, and full-stack developer from Bangladesh.",
+      "Portfolio of Rakib Hasan Shuvo — Full-Stack Developer and CSE student from Bangladesh building web apps, dashboards, and business software.",
     start_url: "/",
     display: "standalone",
     background_color: "#06040f",

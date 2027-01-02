@@ -35,8 +35,8 @@ story.append(HRFlowable(width="100%", thickness=1.2, color=ACCENT))
 
 story.append(Paragraph("PROFESSIONAL SUMMARY", h2))
 story.append(Paragraph(
-    "Computer Science &amp; Engineering student from Bangladesh &amp; Co-Founder / CTO at MavroNex Solutions focused on modern full-stack, AI, SaaS and mobile development. "
-    "Builds responsive apps with React, Next.js, TypeScript, Tailwind CSS, Express, Fastify, Python and MongoDB/PostgreSQL. "
+    "Full-Stack Developer and Computer Science &amp; Engineering student from Bangladesh focused on modern web applications, dashboards, business software, AI, and SaaS development. "
+    "Builds responsive apps with React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, Fastify, Python, PostgreSQL, and MongoDB. "
     "Shipped 54 public GitHub repositories and 30 Vercel deployments including MavroFlow, WebDoctor, CareSync, Sahayata, "
     "WedPlan, BookNook, and banglacli v4.3.1 on npm (4 stars). Open to internships, freelance work and collaborations.",
     body))
@@ -64,8 +64,6 @@ story.append(t)
 
 story.append(Paragraph("SELECTED PROJECTS (54 GitHub repos · 30 Vercel deployments)", h2))
 projects = [
-    ("MavroNex Solutions — Startup Website (Next.js 15, TypeScript, Tailwind) — LIVE: mavronex-solutions.vercel.app",
-     "Official platform for MavroNex Solutions (Co-Founder &amp; CTO), a software engineering, SaaS, AI/ML and digital product startup based in Dhaka, Bangladesh."),
     ("MavroFlow — No-Code AI Automation SaaS (Python, Next.js, Multi-Tenant) — LIVE: mavroflow-frontend.vercel.app",
      "Web-based AI automation and agent builder SaaS with 12 templates, guided builder, natural-language Describe Mode and live Swagger API docs."),
     ("WebDoctor (SiteSastho) — Website Health Checker (Next.js, Neon Postgres, Drizzle) — LIVE: sitesastho.vercel.app",

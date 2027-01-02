@@ -1,6 +1,8 @@
 # portfoliorakib — Rakib Hasan Shuvo Portfolio
 
-Modern portfolio built with Next.js 16 + TypeScript + Tailwind CSS v4 + Framer Motion.
+Personal portfolio for **Rakib Hasan Shuvo** — Full-Stack Developer from Bangladesh building web applications, dashboards, and business software with React, Next.js, TypeScript, Node.js, Express, PostgreSQL, and MongoDB.
+
+Built with Next.js 16 + TypeScript + Tailwind CSS v4 + Framer Motion.
 
 Based on content from:
 - Old portfolio: https://rakibhasanshuvo712-hub.github.io/portfolio/
@@ -30,6 +32,7 @@ npm start
 3. Contact form uses `mailto:` — no backend needed. For a real API form, plug in Formspree/Resend later.
 
 ## Structure
-- `src/app/` — layout, page, globals
-- `src/components/` — Navbar, Hero, About, Skills, Projects, Journey, Contact, Footer
-- `src/data/portfolio.ts` — all editable content
+- `src/app/` — layout, page, CV route, OG/Twitter images, manifest, robots, sitemap, globals
+- `src/components/` — Navbar, Hero, About, Skills, Projects, LiveSites, Journey, Contact, Footer
+- `src/data/` — `portfolio.ts` and `cv.ts` (all editable content)
+- `scripts/generate_cv.py` — regenerates `public/Rakib-Hasan-Shuvo-CV.pdf`

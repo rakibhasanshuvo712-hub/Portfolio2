@@ -18,7 +18,7 @@ export default function Footer() {
           <div>
             <p className="text-sm text-slate-300">© 2026 {profile.name}</p>
             <p className="bg-gradient-to-r from-fuchsia-300 to-cyan-300 bg-clip-text text-[11px] font-bold text-transparent">
-              Co-Founder &amp; CTO · MavroNex Solutions
+              Full-Stack Developer · Bangladesh
             </p>
           </div>
         </div>
@@ -26,7 +26,6 @@ export default function Footer() {
           <Link href="/#projects" className="transition hover:text-white">Projects</Link>
           <Link href="/#sites" className="transition hover:text-white">Live Sites</Link>
           <Link href="/cv" className="transition hover:text-white">CV</Link>
-          <a href="https://mavronex-solutions.vercel.app" target="_blank" rel="noopener noreferrer" className="transition hover:text-white">MavroNex</a>
           <a href={profile.github} target="_blank" rel="noopener noreferrer" className="transition hover:text-white">GitHub</a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="transition hover:text-white">LinkedIn</a>
         </nav>

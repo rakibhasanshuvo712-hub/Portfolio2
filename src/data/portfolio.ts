@@ -273,21 +273,8 @@ const projectList: Project[] = [
     updated: "Sep 2026",
   },
   {
-    id: "mavronex-solutions",
-    index: "16",
-    title: "MavroNex Solutions",
-    category: "Next.js · TypeScript",
-    description:
-      "Official website for MavroNex Solutions (where I serve as Co-Founder & CTO) — a software engineering, SaaS, AI/ML and digital product startup based in Dhaka, Bangladesh.",
-    tags: ["Next.js 15", "TypeScript", "Tailwind", "Framer Motion", "Startup"],
-    live: "https://mavronex-solutions.vercel.app",
-    source: "https://github.com/rakibhasanshuvo712-hub/mavronex-solutions",
-    featured: true,
-    updated: "Dec 2026",
-  },
-  {
     id: "mavroflow-saas-maker",
-    index: "17",
+    index: "16",
     title: "MavroFlow — AI Automation SaaS",
     category: "Python · Next.js",
     description:
@@ -300,11 +287,11 @@ const projectList: Project[] = [
   },
   {
     id: "web-doctor",
-    index: "18",
+    index: "17",
     title: "WebDoctor (SiteSastho)",
     category: "Next.js · PostgreSQL",
     description:
-      "Free website health checker & lead-gen app for MavroNex Solutions — audits Speed, HTTPS, Mobile, SEO, TTFB and Security Headers with AI-generated Bangla summaries.",
+      "Free website health checker — audits Speed, HTTPS, Mobile, SEO, TTFB and Security Headers with AI-generated Bangla summaries.",
     tags: ["Next.js", "Neon Postgres", "Drizzle", "PageSpeed API", "Gemini AI"],
     live: "https://sitesastho.vercel.app",
     source: "https://github.com/rakibhasanshuvo712-hub/web-doctor",
@@ -339,14 +326,6 @@ export type LiveSite = {
 
 // Sites that can be opened in the browser interface below.
 export const liveSites: LiveSite[] = [
-  {
-    id: "mavronex-solutions",
-    name: "MavroNex",
-    domain: "mavronex-solutions.vercel.app",
-    url: "https://mavronex-solutions.vercel.app",
-    blurb: "Official site for MavroNex Solutions — software, SaaS & AI startup in Dhaka.",
-    accent: "from-violet-500/70 via-cyan-600/40 to-transparent",
-  },
   {
     id: "mavroflow",
     name: "MavroFlow",
@@ -446,8 +425,8 @@ export const journey = [
   },
   {
     period: "Oct — Dec 2026",
-    title: "Full-Stack, AI, SaaS & Startup Launch Sprint",
-    desc: "Co-founded MavroNex Solutions (CTO), launched MavroFlow (no-code AI SaaS), WebDoctor (SiteSastho), CareSync, Sahayata, WedPlan, banglacli v4.3.1 on npm and Aegis VPN — 54 repos & 30 Vercel deployments.",
+    title: "Full-Stack, AI & SaaS Launch Sprint",
+    desc: "Launched MavroFlow (no-code AI SaaS), WebDoctor (SiteSastho), CareSync, Sahayata, WedPlan, banglacli v4.3.1 on npm and Aegis VPN — 54 repos & 30 Vercel deployments.",
   },
   {
     period: "Next",
